@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Motorly",
+    "slug": "motorly",
+    "version": "1.0.0",
+    "icon": "./assets/motorly-icon.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#F1F0E8",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.motorly.log",
+      "infoPlist": {
+        "NSFaceIDUsageDescription": "Use Face ID to unlock your private vehicle records.",
+        "NSPhotoLibraryUsageDescription": "Attach photos to your vehicle records."
+      }
+    },
+    "android": {
+      "package": "com.motorly.log",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/motorly-adaptive.png",
+        "backgroundColor": "#1A352D"
+      },
+      "permissions": ["USE_BIOMETRIC", "POST_NOTIFICATIONS"]
+    },
+    "plugins": [
+      "expo-sqlite",
+      ["expo-secure-store", { "configureAndroidBackup": false }],
+      "./plugins/withDeviceOnlyStorage",
+      "expo-local-authentication",
+      ["expo-notifications", { "color": "#265648" }],
+      ["expo-image-picker", {
+        "photosPermission": "Attach photos to your vehicle records.",
+        "cameraPermission": false,
+        "microphonePermission": false
+      }]
+    ]
+  }
+}
