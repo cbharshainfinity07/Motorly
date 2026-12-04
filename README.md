@@ -1,6 +1,12 @@
 # Motorly
 
-Motorly is an offline car maintenance log for iOS and Android. Track service, mileage, and expenses for multiple vehicles, and keep bills and photos with the records they belong to. The garage starts empty, with optional sample data.
+Motorly is an offline car maintenance log for iOS and Android. Track service, mileage, and expenses across multiple vehicles, keep bills and photos with their records, and follow up on recurring problems with Drive Recheck. Your records live on your phone.
+
+## Screenshots
+
+<img src="docs/screenshots/garage.png" width="305" alt="Motorly garage with odometer, quick actions and upcoming maintenance"> <img src="docs/screenshots/welcome.png" width="305" alt="Motorly welcome screen with a summary of its offline features">
+
+Screens shown with demo data from the React Native Web preview.
 
 ## Included
 
@@ -34,6 +40,14 @@ npx expo export --platform all --output-dir dist
 ```
 
 GitHub Actions runs both checks on pushes and pull requests. The Expo export verifies JS bundling. Test native features on physical devices before a release.
+
+## Android APK
+
+Build an installable APK with the `android-apk` EAS profile. This requires Expo sign-in and Android signing credentials.
+
+```bash
+npx eas-cli build --platform android --profile android-apk
+```
 
 ## Data model
 
